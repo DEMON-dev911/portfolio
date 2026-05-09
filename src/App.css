@@ -1,0 +1,31 @@
+@import 'https://fonts.googleapis.com/css2?family=Kumar+One+Outline&family=Permanent+Marker&display=swap';
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Supermercado+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Sail&display=swap');
+@import "tailwindcss";
+
+
+body { 
+  background-color: rgb(16, 15, 15);
+  color: white;
+}
+
+@theme {
+  --font-kumar: 'Kumar One Outline', cursive;
+  --font-permanent-marker: 'Permanent Marker', cursive;
+  --font-dancing-script: 'Dancing Script', cursive;
+  --font-supermercado-one: "Supermercado One", sans-serif;
+  --font-sail: "Sail", cursive;
+}
+
+.flair--4b {
+  background-image: url(https://assets.codepen.io/16327/ui-flair-4.png);
+}
+
+.flair {
+  cursor: pointer;
+  width: 100px;
+  height: 100px;
+  max-height: 20vh;
+  max-width: 20vh;
+}
